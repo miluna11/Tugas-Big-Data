@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data artifacts (keep sample data, ignore generated files)
+data/bigdata.db
+data/output/
+
+# Local report builder & generated report artifacts
+docs/build_laporan.py
+docs/report_meta.json
+docs/logo_unsrat.png
+laporan.md
+laporan.pdf
+
+# Tooling caches & installers
+.pytest_cache/
+.ruff_cache/
+*.msi
