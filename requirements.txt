@@ -1,1 +1,5 @@
-
+requests>=2.31
+pandas>=2.0
+matplotlib>=3.8
+pytest>=7.4
+ruff>=0.4
