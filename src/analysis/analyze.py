@@ -317,3 +317,5 @@ def run(
 
 if __name__ == "__main__":
     run()
+
+# Modul analisis cuaca, Heat Index, hujan BMKG, dan ISPU 4 kota Sulut
