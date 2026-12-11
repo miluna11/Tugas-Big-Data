@@ -66,3 +66,7 @@ python docs/generate_figures.py
 pytest -v
 ruff check src tests docs/generate_figures.py
 ```
+## Anggota Kelompok
+1. Zackly Milan Kimbal (250211060075)
+2. Rey Jeheskiel Tumurang (250211060071)
+3. Gamaliel Calvyn Kaligis (250211060111)
